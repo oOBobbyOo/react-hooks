@@ -9,10 +9,6 @@ export default defineConfig({
   shims: true,
   target: 'es2020',
   platform: 'browser',
-  external: [
-    'node:*',
-    'react',
-    'react-dom',
-  ],
-  exports: true,
+  external: ['node:*', 'react', 'react-dom'],
+  exports: true
 })

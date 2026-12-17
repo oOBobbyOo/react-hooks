@@ -1,3 +1,4 @@
+export { default as useAdaptiveRem } from './useAdaptiveRem'
 export { default as useApi } from './useApi'
 export { default as useAudio } from './useAudio'
 export { default as useBlobity } from './useBlobity'

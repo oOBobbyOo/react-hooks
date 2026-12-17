@@ -2,10 +2,10 @@
   "compilerOptions": {
     "target": "es2016",
     "jsx": "react",
-    "module": "commonjs",
+    "module": "nodenext",
     "rootDir": "./src",
     "outDir": "./dist",
-    "moduleResolution": "node",
+    "moduleResolution": "nodenext",
     "esModuleInterop": true,
     "strict": true,
     "resolveJsonModule": true,
