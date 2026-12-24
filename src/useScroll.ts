@@ -5,7 +5,7 @@ import { off, on } from './shared'
 const useScroll = (ref: RefObject<HTMLElement>) => {
   const [position, setPosition] = useRafState({
     x: 0,
-    y: 0
+    y: 0,
   })
 
   useEffect(() => {
@@ -13,7 +13,7 @@ const useScroll = (ref: RefObject<HTMLElement>) => {
       if (ref.current) {
         setPosition({
           x: ref.current.scrollLeft,
-          y: ref.current.scrollTop
+          y: ref.current.scrollTop,
         })
       }
     }
@@ -21,7 +21,7 @@ const useScroll = (ref: RefObject<HTMLElement>) => {
     if (ref.current) {
       on(ref.current, 'scroll', handler, {
         capture: false,
-        passive: true
+        passive: true,
       })
     }
 

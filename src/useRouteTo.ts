@@ -14,7 +14,7 @@ function useRouteTo() {
 
   return {
     routeTo,
-    refreshPage
+    refreshPage,
   }
 }
 

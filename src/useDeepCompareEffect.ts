@@ -8,13 +8,13 @@ export default function useDeepCompareEffect(effect: EffectCallback, deps: Depen
   if (process.env.NODE_ENV !== 'production') {
     if (!Array.isArray(deps) || !deps.length) {
       console.warn(
-        '`useDeepCompareEffect` should not be used with no dependencies. Use React.useEffect instead.'
+        '`useDeepCompareEffect` should not be used with no dependencies. Use React.useEffect instead.',
       )
     }
 
     if (deps.every(isPrimitive)) {
       console.warn(
-        '`useDeepCompareEffect` should not be used with dependencies that are all primitive values. Use React.useEffect instead.'
+        '`useDeepCompareEffect` should not be used with dependencies that are all primitive values. Use React.useEffect instead.',
       )
     }
   }

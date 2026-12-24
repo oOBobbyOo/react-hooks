@@ -36,8 +36,8 @@ function useMap<K, T>(initialValue?: Iterable<readonly [K, T]>) {
       setAll: useMemoizedFn(setAll),
       remove: useMemoizedFn(remove),
       reset: useMemoizedFn(reset),
-      get: useMemoizedFn(get)
-    }
+      get: useMemoizedFn(get),
+    },
   ] as const
 }
 

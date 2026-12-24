@@ -12,7 +12,7 @@ const useInput = (initialValue: any) => {
   return {
     value,
     onChange: handleChange,
-    reset
+    reset,
   }
 }
 export default useInput

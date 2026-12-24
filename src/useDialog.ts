@@ -46,7 +46,7 @@ const useDialog = (options: DialogOptions = {}): DialogReturn => {
     closeOnEscape = true,
     closeOnClickOutside = true,
     onOpen = null,
-    onClose = null
+    onClose = null,
   } = options
 
   const [isOpen, setIsOpen] = useState(defaultOpen)
@@ -138,7 +138,7 @@ const useDialog = (options: DialogOptions = {}): DialogReturn => {
     open,
     close,
     toggle,
-    dialogRef // 需要绑定到弹窗元素上以支持点击外部关闭功能
+    dialogRef, // 需要绑定到弹窗元素上以支持点击外部关闭功能
   }
 }
 

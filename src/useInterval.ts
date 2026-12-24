@@ -5,7 +5,7 @@ import { isNumber } from './shared'
 const useInterval = (
   fn: () => void,
   delay?: number | null,
-  options: { immediate?: boolean } = {}
+  options: { immediate?: boolean } = {},
 ) => {
   const timerCallback = useMemoizedFn(fn)
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null)

@@ -10,7 +10,7 @@ const useTyped = (strings: string[], extra?: TypedOptions) => {
       strings,
       typeSpeed: 100,
       backSpeed: 60,
-      ...extra
+      ...extra,
     }
 
     typed.current = new Typed(el.current || '', options)

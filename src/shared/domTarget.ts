@@ -35,7 +35,7 @@ export function getTargetElement<T extends TargetType>(target: BasicTarget<T>, d
 
 export function useLatestElement<T extends TargetType>(
   target: BasicTarget<T>,
-  defaultElement?: T | Window
+  defaultElement?: T | Window,
 ) {
   const ref = useRef(getTargetElement(target, defaultElement))
   useEffect(() => {

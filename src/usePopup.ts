@@ -16,8 +16,8 @@ function usePopup(initVisible?: boolean): UsePopup {
     visible,
     {
       openPopup: switchVisible(true),
-      closePopup: switchVisible(false)
-    }
+      closePopup: switchVisible(false),
+    },
   ]
 }
 

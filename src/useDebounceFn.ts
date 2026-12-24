@@ -18,9 +18,9 @@ function useDebounceFn<T extends noop>(fn: T, options?: DebounceOptions) {
           return fnRef.current(...args)
         },
         wait,
-        options
+        options,
       ),
-    []
+    [],
   )
 
   useUnmount(() => {
@@ -30,7 +30,7 @@ function useDebounceFn<T extends noop>(fn: T, options?: DebounceOptions) {
   return {
     run: debounced,
     cancel: debounced.cancel,
-    flush: debounced.flush
+    flush: debounced.flush,
   }
 }
 

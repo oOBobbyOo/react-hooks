@@ -51,7 +51,7 @@ export type RemFitMode = 'cover' | 'contain'
  */
 function useAdaptiveRem({
   pageMode = 'longpage',
-  fit = 'cover'
+  fit = 'cover',
 }: {
   pageMode?: RemPageMode
   fit?: RemFitMode
@@ -89,7 +89,7 @@ function useAdaptiveRem({
       setFontSize(
         fit === 'contain'
           ? Math.min(clientWidth / baseWidth, clientHeight / baseHeight)
-          : Math.max(clientWidth / baseWidth, clientHeight / baseHeight)
+          : Math.max(clientWidth / baseWidth, clientHeight / baseHeight),
       )
     }
 

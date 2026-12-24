@@ -34,7 +34,7 @@ const parseMs = (milliseconds: number): FormattedRes => {
     hours: padZero(Math.floor(milliseconds / 3600000) % 24),
     minutes: padZero(Math.floor(milliseconds / 60000) % 60),
     seconds: padZero(Math.floor(milliseconds / 1000) % 60),
-    milliseconds: padZero(Math.floor(milliseconds) % 1000)
+    milliseconds: padZero(Math.floor(milliseconds) % 1000),
   }
 }
 
@@ -70,7 +70,7 @@ const useCountDown = (options: Options = {}) => {
 
   const { days, hours, minutes, seconds, milliseconds } = useMemo(
     () => format(remainTime),
-    [remainTime]
+    [remainTime],
   )
 
   return [days, hours, minutes, seconds, milliseconds]

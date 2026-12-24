@@ -2,7 +2,7 @@ import { useState, useEffect, MutableRefObject } from 'react'
 
 export default function useOnScreen<T extends Element>(
   ref: MutableRefObject<T>,
-  rootMargin = '0px'
+  rootMargin = '0px',
 ): boolean {
   // 状态是否可见
   const [isIntersecting, setIntersecting] = useState<boolean>(false)
@@ -13,8 +13,8 @@ export default function useOnScreen<T extends Element>(
         setIntersecting(entry.isIntersecting)
       },
       {
-        rootMargin
-      }
+        rootMargin,
+      },
     )
     if (ref.current) {
       observer.observe(ref.current)

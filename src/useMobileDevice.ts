@@ -4,7 +4,7 @@ const getMobileDetect = (userAgent: string) => {
 
   return {
     isAndroid: isAndroid(),
-    isIos: isIos()
+    isIos: isIos(),
   }
 }
 

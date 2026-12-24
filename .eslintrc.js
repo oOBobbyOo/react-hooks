@@ -21,7 +21,7 @@ module.exports = {
   },
   plugins: ['react', 'react-hooks', '@typescript-eslint', 'prettier'],
   rules: {
-    'prettier/prettier': [error, { trailingComma: 'all' }],
+    'prettier/prettier': ['error', { trailingComma: 'all' }],
     '@typescript-eslint/no-explicit-any': ['off'],
     '@typescript-eslint/no-empty-function': 'off',
     'react-hooks/rules-of-hooks': 'error',

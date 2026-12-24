@@ -60,7 +60,7 @@ const useMediaQuery = (limits = [768, 1024, 1440, 1920]) => {
       return () => {
         // 卸载 hook 时移除监听
         mediaList.forEach((currMedia, i) =>
-          currMedia.removeEventListener('change', onChangeList[i])
+          currMedia.removeEventListener('change', onChangeList[i]),
         )
       }
     }

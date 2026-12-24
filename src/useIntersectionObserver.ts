@@ -5,7 +5,7 @@ import type { RefObject } from 'react'
 
 const useIntersectionObserver = <T extends Element>(
   ref: RefObject<T>,
-  options: IntersectionObserverInit = {}
+  options: IntersectionObserverInit = {},
 ) => {
   const [isIntersecting, setIsIntersecting] = useState(false)
 

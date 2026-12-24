@@ -6,7 +6,6 @@
     "rootDir": "./src",
     "outDir": "./dist",
     "moduleResolution": "nodenext",
-    "esModuleInterop": true,
     "strict": true,
     "resolveJsonModule": true,
     "skipLibCheck": true

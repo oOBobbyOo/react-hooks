@@ -34,8 +34,8 @@ function useSet<K>(initialValue?: Iterable<K>) {
     {
       add: useMemoizedFn(add),
       remove: useMemoizedFn(remove),
-      reset: useMemoizedFn(reset)
-    }
+      reset: useMemoizedFn(reset),
+    },
   ] as const
 }
 

@@ -9,7 +9,7 @@ interface Config extends Omit<SWRConfiguration, 'shouldFetch'> {
 const useApi = (
   fetcher: (params?: any) => Promise<SWRResponse>,
   params?: any,
-  { shouldFetch, ...config }: Config = {}
+  { shouldFetch, ...config }: Config = {},
 ) => {
   const shouldPullRequest = useMemo(() => {
     if (shouldFetch !== undefined) return shouldFetch
@@ -44,14 +44,14 @@ const useApi = (
     revalidateOnMount: true, // 所在组件挂载时自动更新， 如果不设置， 却传了 initialData 会自动设置为 false
     revalidateOnFocus: false, // 聚焦时自动请求
 
-    ...config // 重写默认配置
+    ...config, // 重写默认配置
   })
 
   return {
     data,
     reload: mutate,
     error,
-    loading: Boolean(key && !error && isValidating)
+    loading: Boolean(key && !error && isValidating),
   }
 }
 

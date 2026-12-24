@@ -2,7 +2,7 @@ import { useCallback, useState } from 'react'
 import Cookies from 'js-cookie'
 
 const useCookie = (
-  cookieName: string
+  cookieName: string,
 ): [string | null, (newValue: string, options?: Cookies.CookieAttributes) => void, () => void] => {
   const [value, setValue] = useState<string | null>(() => Cookies.get(cookieName) || null)
 
@@ -11,7 +11,7 @@ const useCookie = (
       Cookies.set(cookieName, newValue, options)
       setValue(newValue)
     },
-    [cookieName]
+    [cookieName],
   )
 
   const deleteCookie = useCallback(() => {

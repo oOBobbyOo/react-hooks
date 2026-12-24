@@ -15,7 +15,7 @@ const defaultOptions: Partial<Options> = {
   focusableElementsOffsetY: 4,
   mode: 'normal',
   focusableElements:
-    '[data-blobity], a:not([data-no-blobity]), button:not([data-no-blobity]), [data-blobity-tooltip]'
+    '[data-blobity], a:not([data-no-blobity]), button:not([data-no-blobity]), [data-blobity-tooltip]',
 }
 
 function useBlobity(options: Partial<Options> = defaultOptions) {
@@ -44,7 +44,7 @@ function useBlobity(options: Partial<Options> = defaultOptions) {
 
   return {
     blobity,
-    reset
+    reset,
   }
 }
 

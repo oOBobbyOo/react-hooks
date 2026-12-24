@@ -11,7 +11,7 @@ export interface State {
 const useWindowScroll = (): State => {
   const [state, setState] = useRafState<State>(() => ({
     x: isBrowser ? window.pageXOffset : 0,
-    y: isBrowser ? window.pageYOffset : 0
+    y: isBrowser ? window.pageYOffset : 0,
   }))
 
   useEffect(() => {
@@ -23,7 +23,7 @@ const useWindowScroll = (): State => {
         return state.x !== pageXOffset || state.y !== pageYOffset
           ? {
               x: pageXOffset,
-              y: pageYOffset
+              y: pageYOffset,
             }
           : state
       })
@@ -35,7 +35,7 @@ const useWindowScroll = (): State => {
 
     on(window, 'scroll', handler, {
       capture: false,
-      passive: true
+      passive: true,
     })
 
     return () => {

@@ -6,17 +6,17 @@
     "react",
     "react-hooks"
   ],
-  "author": "Bobby",
   "license": "MIT",
+  "author": "Bobby",
+  "files": [
+    "dist"
+  ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": "./dist/index.js",
     "./package.json": "./package.json"
   },
-  "files": [
-    "dist"
-  ],
   "scripts": {
     "dev": "tsdown --watch",
     "build": "tsdown",
@@ -67,14 +67,14 @@
     "tsdown": "^0.16.4",
     "typescript": "^5.0.0"
   },
-  "lint-staged": {
-    "src/**/*.{js,jsx,ts.tsx}": [
-      "pnpm lint:fix"
-    ]
-  },
   "husky": {
     "hooks": {
       "pre-commit": "lint-staged"
     }
+  },
+  "lint-staged": {
+    "src/**/*.{js,jsx,ts.tsx}": [
+      "pnpm lint:fix"
+    ]
   }
 }

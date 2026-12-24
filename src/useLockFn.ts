@@ -16,7 +16,7 @@ const useLockFn = <P extends any[] = any[], V = any>(fn: (...args: P) => Promise
         throw e
       }
     },
-    [fn]
+    [fn],
   )
 }
 

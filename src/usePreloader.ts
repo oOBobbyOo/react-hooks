@@ -31,7 +31,7 @@ interface UsePreloaderReturn {
 
 const usePreloader = (
   manifests: ManifestItem[] = [],
-  options: UsePreloaderOptions = {}
+  options: UsePreloaderOptions = {},
 ): UsePreloaderReturn => {
   const { autoStart = true, onComplete, onProgress, onError } = options
 
@@ -56,7 +56,7 @@ const usePreloader = (
     queueRef.current.on('fileload', (event: any) => {
       setAssets((prev) => ({
         ...prev,
-        [event.item.id]: event.result
+        [event.item.id]: event.result,
       }))
     })
 
@@ -91,7 +91,7 @@ const usePreloader = (
 
       queueRef.current.loadManifest(manifestsToLoad)
     },
-    [manifests]
+    [manifests],
   )
 
   // 获取资源
@@ -99,7 +99,7 @@ const usePreloader = (
     (id: string): LoadedAsset | undefined => {
       return assets[id]
     },
-    [assets]
+    [assets],
   )
 
   // 自动开始加载
@@ -115,7 +115,7 @@ const usePreloader = (
     assets,
     error,
     load,
-    getAsset
+    getAsset,
   }
 }
 

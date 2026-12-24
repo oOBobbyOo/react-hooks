@@ -35,7 +35,7 @@ const useScrollToTop = (options: UseScrollToTopOptions = {}): UseScrollToTopRetu
 
     // 使用passive提升滚动性能
     window.addEventListener('scroll', throttledHandleScroll, {
-      passive: true
+      passive: true,
     })
 
     return () => {
@@ -60,7 +60,7 @@ const useScrollToTop = (options: UseScrollToTopOptions = {}): UseScrollToTopRetu
       window.scrollTo({
         top: 0,
         left: 0,
-        behavior: 'smooth'
+        behavior: 'smooth',
       })
 
       // 监听滚动结束
@@ -116,7 +116,7 @@ const useScrollToTop = (options: UseScrollToTopOptions = {}): UseScrollToTopRetu
   return {
     isVisible,
     scrollToTop,
-    isScrolling
+    isScrolling,
   }
 }
 

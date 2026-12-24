@@ -14,7 +14,7 @@ type IProtalProps = {
 const usePortal = (el: Element = document.body) => {
   const [portal, setPortal] = useState<IProtalProps>({
     render: () => null,
-    remove: () => null
+    remove: () => null,
   })
 
   const createPortals = useCallback((el: Element) => {

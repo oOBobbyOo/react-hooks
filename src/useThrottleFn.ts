@@ -18,9 +18,9 @@ function useThrottleFn<T extends noop>(fn: T, options?: ThrottleOptions) {
           return fnRef.current(...args)
         },
         wait,
-        options
+        options,
       ),
-    []
+    [],
   )
 
   useUnmount(() => {
@@ -30,7 +30,7 @@ function useThrottleFn<T extends noop>(fn: T, options?: ThrottleOptions) {
   return {
     run: throttled,
     cancel: throttled.cancel,
-    flush: throttled.flush
+    flush: throttled.flush,
   }
 }
 

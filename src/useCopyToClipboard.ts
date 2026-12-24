@@ -14,7 +14,7 @@ const useCopyToClipboard = (): [CopyToClipboardState, (value: string) => void] =
   const [state, setState] = useSetState<CopyToClipboardState>({
     value: undefined,
     error: undefined,
-    noUserInteraction: true
+    noUserInteraction: true,
   })
 
   const copyToClipboard = useCallback((value: any) => {
@@ -31,7 +31,7 @@ const useCopyToClipboard = (): [CopyToClipboardState, (value: string) => void] =
         setState({
           value,
           error,
-          noUserInteraction: true
+          noUserInteraction: true,
         })
         return
       }
@@ -42,7 +42,7 @@ const useCopyToClipboard = (): [CopyToClipboardState, (value: string) => void] =
         setState({
           value,
           error,
-          noUserInteraction: true
+          noUserInteraction: true,
         })
         return
       }
@@ -51,13 +51,13 @@ const useCopyToClipboard = (): [CopyToClipboardState, (value: string) => void] =
       setState({
         value: normalizedValue,
         error: undefined,
-        noUserInteraction
+        noUserInteraction,
       })
     } catch (error: any) {
       setState({
         value: normalizedValue,
         error,
-        noUserInteraction
+        noUserInteraction,
       })
     }
   }, [])

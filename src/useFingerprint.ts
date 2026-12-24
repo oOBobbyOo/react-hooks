@@ -30,7 +30,7 @@ function useFingerprint() {
           screenResolution,
           os,
           visitorId,
-          extProps: ''
+          extProps: '',
         }
 
         setTrace(trace)
@@ -38,7 +38,7 @@ function useFingerprint() {
   }, [])
 
   return {
-    trace
+    trace,
   }
 }
 

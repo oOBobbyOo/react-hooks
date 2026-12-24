@@ -8,7 +8,7 @@ function useEventListener<K extends keyof MediaQueryListEventMap>(
   eventName: K,
   handler: (event: MediaQueryListEventMap[K]) => void,
   element: MediaQueryList,
-  options?: boolean | AddEventListenerOptions
+  options?: boolean | AddEventListenerOptions,
 ): void
 
 // Window Event based useEventListener interface
@@ -16,7 +16,7 @@ function useEventListener<K extends keyof WindowEventMap>(
   eventName: K,
   handler: (event: WindowEventMap[K]) => void,
   element?: Window,
-  options?: boolean | AddEventListenerOptions
+  options?: boolean | AddEventListenerOptions,
 ): void
 
 // Document Event based useEventListener interface
@@ -24,18 +24,18 @@ function useEventListener<K extends keyof DocumentEventMap>(
   eventName: K,
   handler: (event: DocumentEventMap[K]) => void,
   element: Document,
-  options?: boolean | AddEventListenerOptions
+  options?: boolean | AddEventListenerOptions,
 ): void
 
 // HTMLElement Event based useEventListener interface
 function useEventListener<
   K extends keyof HTMLElementEventMap,
-  T extends HTMLElement = HTMLDivElement
+  T extends HTMLElement = HTMLDivElement,
 >(
   eventName: K,
   handler: (event: HTMLElementEventMap[K]) => void,
   element: T,
-  options?: boolean | AddEventListenerOptions
+  options?: boolean | AddEventListenerOptions,
 ): void
 
 // Element Event based useEventListener interface
@@ -43,7 +43,7 @@ function useEventListener<K extends keyof ElementEventMap, T extends Element = E
   eventName: K,
   handler: (event: ElementEventMap[K]) => void,
   element: T,
-  options?: boolean | AddEventListenerOptions
+  options?: boolean | AddEventListenerOptions,
 ): void
 
 function useEventListener<
@@ -52,7 +52,7 @@ function useEventListener<
   KM extends keyof MediaQueryListEventMap,
   KW extends keyof WindowEventMap,
   KD extends keyof DocumentEventMap,
-  T extends TargetType
+  T extends TargetType,
 >(
   eventName: KH | KE | KM | KW | KD | KH | string,
   handler: (
@@ -66,7 +66,7 @@ function useEventListener<
     ...p: any[]
   ) => void,
   element?: BasicTarget<T>,
-  options?: boolean | AddEventListenerOptions
+  options?: boolean | AddEventListenerOptions,
 ) {
   const savedHandler = useLatest(handler)
   const targetElementRef = useLatestElement(element, defaultWindow)

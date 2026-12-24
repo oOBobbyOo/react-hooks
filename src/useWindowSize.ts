@@ -5,7 +5,7 @@ import { isBrowser, off, on } from './shared'
 const useWindowSize = (initialWidth = Infinity, initialHeight = Infinity) => {
   const [state, setState] = useRafState<{ width: number; height: number }>({
     width: isBrowser ? window.innerWidth : initialWidth,
-    height: isBrowser ? window.innerHeight : initialHeight
+    height: isBrowser ? window.innerHeight : initialHeight,
   })
 
   useEffect((): (() => void) | void => {
@@ -13,7 +13,7 @@ const useWindowSize = (initialWidth = Infinity, initialHeight = Infinity) => {
       const handler = () => {
         setState({
           width: window.innerWidth,
-          height: window.innerHeight
+          height: window.innerHeight,
         })
       }
 
